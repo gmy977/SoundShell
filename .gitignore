@@ -1,0 +1,22 @@
+# OS / Editor
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+.idea/
+.vscode/
+
+# Android / Gradle build outputs & secrets
+android/.gradle/
+android/.kotlin/
+android/build/
+android/app/build/
+android/local.properties
+*.jks
+*.keystore
+keystore.properties
+
+# Temporary artifacts
+*.log
+*.tmp
+node_modules/

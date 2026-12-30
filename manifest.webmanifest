@@ -1,0 +1,17 @@
+{
+  "name": "SoundShell · 音壳",
+  "short_name": "音壳",
+  "description": "离线无损 MP4 音轨直抽工具（零重编码封装 .m4a）",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0f1113",
+  "theme_color": "#0f1113",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
